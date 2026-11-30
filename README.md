@@ -10,7 +10,7 @@ Create a separate Supabase demo project, run `database.sql` in its SQL editor, a
 
 ## Collaboration
 
-Incoming contribution PR: pending.
+Incoming contribution PR: https://github.com/vistula-team-project-72995/vistula-task-manager/pull/1 (merged).
 Outgoing contribution PR: pending.
 
 The partner contributes `contribution.html` and `contribution.json` in a pull request.
